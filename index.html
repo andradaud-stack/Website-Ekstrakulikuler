@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Ekstrakurikuler SMKN 2 SEMARANG</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <h1>Direktori Ekstrakurikuler SMKN 2 Semarang</h1>
+            <p class="tagline">Berkarakter, Berpestasi, dan Juara</p>
+        </div>
+    </header>
+    
+    <main class="container">
+        <section class="welcome-section">
+            <div class="welcome-card">
+                <h2>Selamat Datang!</h2>
+                <p class="welcome-text">
+                    Selamat datang di halaman informasi ekstrakurikuler SMKN 2 Semarang. 
+                    Temukan kegiatan yang sesuai dengan minat dan bakat Anda untuk pengembangan diri yang optimal.
+                </p>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section class="activity-section">
+            <h2 class="section-title">Kegiatan Ekstrakurikuler</h2>
+            
+            <div class="gallery-container">
+                <div class="image-card">
+                    <img src="ekstra1.jpg" alt="Kegiatan Pramuka" class="activity-image">
+                    <div class="card-content">
+                        <h3>Pramuka</h3>
+                        <p class="image-caption">Di bawah bendera, kita bersatu. Kekompakan adalah kekuatan kami.</p>
+                    </div>
+                </div>
+                
+                <div class="image-card">
+                    <img src="ekstra2.jpg" alt="Kegiatan Futsal" class="activity-image">
+                    <div class="card-content">
+                        <h3>Futsal</h3>
+                        <p class="image-caption">Semangat, sportivitas, dan kerja sama tim yang tak pernah padam di lapangan futsal.</p>
+                    </div>
+                </div>
+                
+                <div class="image-card">
+                    <img src="ekstra3.jpg" alt="Kegiatan Tari Saman" class="activity-image">
+                    <div class="card-content">
+                        <h3>Tari Saman</h3>
+                        <p class="image-caption">Keindahan budaya terpancar dalam setiap gerakan. Tari tradisional adalah warisan yang harus kita jaga.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="more-info">
+                Jelajahi lebih banyak kegiatan kami di
+                <a href="https://smkn2semarang.sch.id/" target="_blank" class="website-link">Website Resmi SMKN 2 Semarang</a>
+            </p>
+        </section>
+
+        <section class="schedule-section">
+            <h2 class="section-title">Jadwal Ekstrakurikuler</h2>
+            <div class="table-container">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Hari</th>
+                            <th>Kegiatan</th>
+                            <th>Waktu</th>
+                            <th>Tempat</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Senin</td>
+                            <td>Badminton</td>
+                            <td>16.00 - 17.30</td>
+                            <td>Aula</td>
+                        </tr>
+                        <tr>
+                            <td>Selasa</td>
+                            <td>Futsal</td>
+                            <td>16.00 - 17.30</td>
+                            <td>Lapangan Futsal</td>
+                        </tr>
+                        <tr>
+                            <td>Rabu</td>
+                            <td>Tari Saman</td>
+                            <td>16.00 - 18.00</td>
+                            <td>Ruang Tari</td>
+                        </tr>
+                        <tr>
+                            <td>Kamis</td>
+                            <td>PMR</td>
+                            <td>16.00 - 18.00</td>
+                            <td>Ruang PMR</td>
+                        </tr>
+                        <tr>
+                            <td>Jumat</td>
+                            <td>Pramuka</td>
+                            <td>15.00 - 17.00</td>
+                            <td>Lapangan Upacara</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="registration-section">
+            <h2 class="section-title">Bergabung Dengan Kami</h2>
+            <div class="form-container-wide">
+                <form action="registration_success.html" method="get">
+
+                    <div class="form-group">
+                        <label for="nama">Nama lengkap:</label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="kelas">Kelas:</label>
+                        <input type="text" id="kelas" name="kelas" placeholder="Contoh: X PPLG 1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ekskul">Pilih Ekstrakurikuler:</label>
+                        <select name="ekskul" id="ekskul" required>
+                            <option value="">--Pilih Ekstrakurikuler--</option>
+                            <option value="badminton">Badminton</option>
+                            <option value="futsal">Futsal</option>
+                            <option value="tari saman">Tari Saman</option>
+                            <option value="pmr">PMR</option>
+                            <option value="pramuka">Pramuka</option>
+                        </select>   
+                    </div>
+
+                    <div class="form-group">
+                        <label for="alasan">Alasan Bergabung:</label>
+                        <textarea name="alasan" id="alasan" rows="4" placeholder="Ceritakan mengapa Anda ingin bergabung..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">Kirim Pendaftaran</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h3>SMKN 2 Semarang</h3>
+                <p>Jl. Dokter Cipto No.121A, Karangturi, Kec. Semarang Timur, Kota Semarang, Jawa Tengah 50124</p>
+            </div>
+            <div class="footer-links">
+                <a href="https://smkn2semarang.sch.id/" target="_blank">Tentang Kami</a>
+                <a href="https://smkn2semarang.sch.id/">Kontak</a>
+                <a href="https://smkn2semarang.sch.id/">Kebijakan Privasi</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2020 - 2025 SMK Negeri 2 Semarang All rights reserved</p>
+        </div>
+    </footer>
+</body>
+</html>
